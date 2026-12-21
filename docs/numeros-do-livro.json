@@ -1,0 +1,135 @@
+{
+ "Abominação Rubi": {
+  "def": 33,
+  "inic": 8,
+  "perc": 12,
+  "fort": 21,
+  "refl": 8,
+  "vont": 15,
+  "luta": 26
+ },
+ "Humano Matador": {
+  "def": 18,
+  "inic": 8,
+  "perc": 2,
+  "fort": 7,
+  "refl": 12,
+  "vont": 3,
+  "luta": 13,
+  "pont": 13
+ },
+ "Mago Matador": {
+  "def": 19,
+  "inic": 6,
+  "perc": 4,
+  "fort": 3,
+  "refl": 15,
+  "vont": 8,
+  "conh": 10,
+  "mist": 10,
+  "luta": 12
+ },
+ "Jaren": {
+  "def": 24,
+  "inic": 12,
+  "perc": 6,
+  "fort": 17,
+  "refl": 11,
+  "vont": 5,
+  "luta": 14
+ },
+ "Guardião de Aço": {
+  "def": 20,
+  "inic": 4,
+  "perc": 4,
+  "fort": 14,
+  "refl": 4,
+  "vont": 9,
+  "luta": 16
+ },
+ "Guardião de Rubi": {
+  "def": 24,
+  "inic": 5,
+  "perc": 14,
+  "fort": 17,
+  "refl": 5,
+  "vont": 11,
+  "luta": 17
+ },
+ "Anão Capanga": {
+  "def": 17,
+  "inic": 1,
+  "perc": 5,
+  "fort": 7,
+  "refl": 3,
+  "vont": 0,
+  "luta": 10
+ },
+ "Anão Veterano": {
+  "def": 20,
+  "inic": 2,
+  "perc": 8,
+  "fort": 13,
+  "refl": 2,
+  "vont": 7,
+  "luta": 12,
+  "pont": 12
+ },
+ "Humano Mercenário": {
+  "def": 16,
+  "inic": 5,
+  "perc": 3,
+  "fort": 6,
+  "refl": 10,
+  "vont": 1,
+  "luta": 11,
+  "pont": 11
+ },
+ "Stroka": {
+  "def": 21,
+  "inic": 9,
+  "perc": 4,
+  "fort": 16,
+  "refl": 10,
+  "vont": 4,
+  "luta": 14
+ },
+ "Zhura": {
+  "def": 24,
+  "inic": 6,
+  "perc": 8,
+  "fort": 16,
+  "refl": 10,
+  "vont": 4,
+  "luta": 16
+ },
+ "Troll Rubi": {
+  "def": 23,
+  "inic": 5,
+  "perc": 14,
+  "fort": 17,
+  "refl": 5,
+  "vont": 11,
+  "luta": 17
+ },
+ "Lobo": {
+  "def": 14,
+  "inic": 5,
+  "perc": 6,
+  "fort": 6,
+  "refl": 3,
+  "vont": 1,
+  "sobr": 6,
+  "luta": 7
+ },
+ "Gorlogg": {
+  "def": 16,
+  "inic": 4,
+  "perc": 3,
+  "fort": 8,
+  "refl": 5,
+  "vont": 3,
+  "atle": 9,
+  "luta": 9
+ }
+}

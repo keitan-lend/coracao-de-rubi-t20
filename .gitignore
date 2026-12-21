@@ -1,0 +1,6 @@
+*.pdf
+originais/
+packs/
+__pycache__/
+log.txt
+chk*.py

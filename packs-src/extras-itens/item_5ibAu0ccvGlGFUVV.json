@@ -1,0 +1,80 @@
+{
+  "_id": "5ibAu0ccvGlGFUVV",
+  "name": "Manopla dos Anões",
+  "type": "equipamento",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [
+    {
+      "_id": "amI33JVIylQUSJQS",
+      "name": "Manopla dos Anões",
+      "type": "base",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "key": "system.atributos.for.bonus",
+            "value": "2",
+            "type": "add",
+            "phase": "initial"
+          }
+        ],
+        "onuse": true,
+        "abilityUse": {
+          "description": "",
+          "automatic": false,
+          "aumenta": false,
+          "custo": 1,
+          "names": [],
+          "types": [
+            "self"
+          ]
+        }
+      },
+      "disabled": true,
+      "transfer": true,
+      "flags": {
+        "tormenta20": {}
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "flags": {},
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "system": {
+    "description": {
+      "value": "<p>Uma vez por rodada, você pode gastar 1 PM para receber +2 em Força por 1 rodada. Acessório menor, preço T$ 9.000.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 43)",
+    "tipo": "acessorio",
+    "preco": 9000,
+    "espacos": 1,
+    "qtd": 1
+  },
+  "_key": "!items!5ibAu0ccvGlGFUVV"
+}

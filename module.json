@@ -1,0 +1,16 @@
+{
+  "id": "coracao-de-rubi-t20",
+  "title": "Coração de Rubi - Tormenta20",
+  "description": "Fichas, mapas, handouts e itens para a Jornada Heroica Coração de Rubi. Não inclui a história: é preciso ter o livro.",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "relationships": { "systems": [ { "id": "tormenta20", "type": "system", "compatibility": { "minimum": "1.6.7", "verified": "1.6.7" } } ] },
+  "packs": [
+    { "name": "aventuras", "label": "Coração de Rubi - Aventuras", "type": "Adventure", "path": "packs/aventuras", "system": "tormenta20", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } },
+    { "name": "extras-itens", "label": "Coração de Rubi - Itens e Parceiros", "type": "Item", "path": "packs/extras-itens", "system": "tormenta20", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } }
+  ],
+  "packFolders": [ { "name": "Coração de Rubi", "sorting": "m", "color": "#6b0606", "packs": ["aventuras", "extras-itens"] } ],
+  "url": "https://github.com/keitan-lend/coracao-de-rubi-t20",
+  "manifest": "https://github.com/keitan-lend/coracao-de-rubi-t20/releases/latest/download/module.json",
+  "download": "https://github.com/keitan-lend/coracao-de-rubi-t20/releases/latest/download/module.zip"
+}

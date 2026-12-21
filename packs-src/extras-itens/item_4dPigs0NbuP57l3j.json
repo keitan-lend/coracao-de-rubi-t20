@@ -1,0 +1,99 @@
+{
+  "name": "K (Parceiro)",
+  "type": "poder",
+  "img": "modules/coracao-de-rubi-t20/assets/aventura-02/tokens/k.webp",
+  "effects": [
+    {
+      "_id": "rQpctdCHYZzjbAIz",
+      "name": "K (Parceiro)",
+      "type": "base",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.defesa.bonus",
+            "value": "2",
+            "type": "add",
+            "phase": "initial"
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "flags": {
+        "tormenta20": {}
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Parceiro veterano. Você recebe +2 na Defesa e, uma vez por cena, pode rolar novamente um teste de perícia recém-realizado.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 43)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "sort": 800000,
+  "_id": "4dPigs0NbuP57l3j",
+  "_key": "!items!4dPigs0NbuP57l3j"
+}
