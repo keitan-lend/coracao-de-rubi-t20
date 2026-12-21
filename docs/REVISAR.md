@@ -6,3 +6,12 @@
 - Mapas ampliados de ~960 px (ficam um pouco borrados); grade impressa mantida e alinhada à do Foundry; números das salas mantidos.
 - Perigos, armadilhas e tesouros rolados em tabela não viraram documentos.
 - Recompensas do cofre (aço-rubi, flechas, machado): só o pedaço de aço-rubi virou item.
+
+# Para revisar (aventuras 1, 3, 4, 5 e 6)
+- Só a aventura 2 tem mapas no livro. As demais usam uma cena com fundo neutro por combate; troque o fundo pelo seu mapa.
+- Criaturas do livro básico vieram do compêndio de ameaças do sistema.
+- Dazan usa o Vampiro com Defesa 36 e sem Presença Majestosa. "Guardiã do Cofre" é a Hidra; "Irmã Medusa" é a Cultista da Traição.
+- "Cavaleiros do leopardo negro": usada a ficha do Cavaleiro do Leopardo Sangrento (livro básico, p. 295).
+- Sihnion & Sillion são um ator só, como no livro.
+- Ataques especiais citados só no texto (armas do bando pirata, bestas dos guardas de Aslavi) não foram ajustados.
+- Masaru: três itens, um por nível; só o +2 em ataque tem efeito automático.

@@ -1,0 +1,36 @@
+{
+  "name": "Armadura Rubra",
+  "type": "equipamento",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "system": {
+    "qtd": 1,
+    "preco": 0,
+    "espacos": 1,
+    "tipo": "acessorio",
+    "description": {
+      "value": "<p>Armadura de matéria vermelha, de qualquer tipo do livro básico, com três melhorias e três encantos. Ajusta-se ao usuário e concede resistência a Tormenta +5.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 109)"
+  },
+  "_id": "jjgBD4i1fmwASCPz",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!jjgBD4i1fmwASCPz"
+}

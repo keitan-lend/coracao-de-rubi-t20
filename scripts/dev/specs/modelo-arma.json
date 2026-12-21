@@ -1,0 +1,152 @@
+{
+ "name": "Espada longa",
+ "type": "arma",
+ "img": "systems/tormenta20/icons/itens/equipamentos/espada-longa.webp",
+ "effects": [],
+ "folder": "HkeRANb2t5R9UKLQ",
+ "sort": 100000,
+ "flags": {},
+ "system": {
+  "description": {
+   "value": "<section class=\"secret\">Espada longa</section><p style=\"text-align:justify\">Arma típica de soldados e guerreiros, esta espada de dois gumes tem lâmina reta medindo entre 80cm e 1m.</p>",
+   "unidentified": ""
+  },
+  "source": "Tormenta20 — Edição Jogo do Ano, p. 148",
+  "equipado": 1,
+  "equipado2": {
+   "slot": 0,
+   "type": "hand"
+  },
+  "carregado": true,
+  "peso": 2,
+  "espacos": 1,
+  "qtd": 1,
+  "preco": 15,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "rolls": [
+   {
+    "name": "Ataque",
+    "key": "ataque0",
+    "type": "ataque",
+    "parts": [
+     [
+      "1d20",
+      "",
+      ""
+     ],
+     [
+      "luta",
+      "",
+      ""
+     ],
+     [
+      "",
+      "",
+      ""
+     ]
+    ],
+    "versatil": "",
+    "adaptavel": ""
+   },
+   {
+    "name": "Dano",
+    "key": "dano1",
+    "type": "dano",
+    "parts": [
+     [
+      "1d8+10",
+      "corte",
+      "weapon"
+     ],
+     [
+      "",
+      "",
+      ""
+     ],
+     [
+      "2d4",
+      "acido",
+      ""
+     ]
+    ],
+    "versatil": "",
+    "adaptavel": ""
+   }
+  ],
+  "criticoM": 19,
+  "criticoX": 2,
+  "alcance": "-",
+  "tipoUso": "sim",
+  "propriedades": {
+   "ada": false,
+   "agi": false,
+   "alo": false,
+   "dup": false,
+   "ver": false,
+   "adaptavel": false,
+   "agil": false,
+   "alongada": false,
+   "arremesso": false,
+   "ataqueDistancia": false,
+   "duasMaos": false,
+   "dupla": false,
+   "leve": false,
+   "municao": false,
+   "versatil": false
+  },
+  "ativacao": {
+   "custo": null,
+   "condicao": "",
+   "execucao": "",
+   "qtd": "",
+   "special": ""
+  },
+  "chatFlavor": "",
+  "consume": {
+   "type": "",
+   "target": "",
+   "amount": null,
+   "mpMultiplier": false
+  },
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "ataques": 0,
+  "proficiencia": "marcial",
+  "proposito": "corpo-a-corpo",
+  "empunhadura": "uma",
+  "size": "normal",
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "14.370",
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "createdTime": null,
+  "modifiedTime": null,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_id": "18tqwPYcbBIDA7TH"
+}

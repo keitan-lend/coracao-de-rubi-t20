@@ -133,6 +133,8 @@ def fix_actor(a,text):
     s['attributes']['defesa'].update({'base':defesa-soma,'outros':0})
     m=re.search(r'CD (\d+)',flat(text).split('Magias',1)[1]) if 'Magias' in text else None
     s['attributes']['cd']=int(m.group(1)) if m else 0
+    tes=s['detalhes'].get('tesouro') or ''
+    s['detalhes']['tesouro']='Nenhum.' if tes.startswith('Nenhum') else tes
     return {'def':defesa,**sk}
 T20AB=dict(acro='des',ades='car',atle='for',atua='car',cava='des',conh='int',cura='sab',dipl='car',enga='car',fort='con',furt='des',guer='int',inic='des',inti='car',intu='sab',inve='int',joga='car',ladi='des',luta='for',mist='int',nobr='int',perc='sab',pilo='des',pont='des',refl='des',reli='sab',sobr='sab',vont='sab',alfa='int',alqu='int',arme='int',arte='int',cozi='int',enge='int')
 SIZE=dict(min=5,peq=2,med=0,gra=-2,eno=-5,col=-10)

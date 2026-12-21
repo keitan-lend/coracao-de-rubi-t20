@@ -1,0 +1,543 @@
+{
+ "01 Estátua Animada": {
+  "def": 19,
+  "inic": 2,
+  "perc": 4,
+  "fort": 13,
+  "refl": 2,
+  "vont": 7,
+  "luta": 12
+ },
+ "01 Mamãe Glop": {
+  "def": 17,
+  "inic": 2,
+  "perc": -1,
+  "fort": 13,
+  "refl": 7,
+  "vont": 2,
+  "luta": 12
+ },
+ "01 Zelin Alexevich": {
+  "def": 19,
+  "inic": 10,
+  "perc": 8,
+  "fort": 11,
+  "refl": 8,
+  "vont": 5,
+  "atle": 7,
+  "luta": 13
+ },
+ "01 Milla Hofforva": {
+  "def": 14,
+  "inic": 4,
+  "perc": 2,
+  "fort": 0,
+  "refl": 5,
+  "vont": 11,
+  "conh": 6,
+  "mist": 8
+ },
+ "01 Ruschel Vodorov": {
+  "def": 19,
+  "inic": 11,
+  "perc": 7,
+  "fort": 5,
+  "refl": 9,
+  "vont": 2,
+  "luta": 7,
+  "pont": 9
+ },
+ "01 Igor Raitter": {
+  "def": 21,
+  "inic": 3,
+  "perc": 7,
+  "fort": 7,
+  "refl": 2,
+  "vont": 13,
+  "luta": 10
+ },
+ "01 Stagh": {
+  "def": 22,
+  "inic": 6,
+  "perc": 4,
+  "fort": 7,
+  "refl": 12,
+  "vont": 4,
+  "luta": 16
+ },
+ "03 Assassino Putrefato": {
+  "def": 24,
+  "inic": 15,
+  "perc": 7,
+  "fort": 14,
+  "refl": 19,
+  "vont": 7,
+  "acro": 15,
+  "furt": 20,
+  "luta": 25
+ },
+ "03 Enxame de Papa-dim": {
+  "def": 19,
+  "inic": 12,
+  "perc": 8,
+  "fort": 19,
+  "refl": 14,
+  "vont": 8
+ },
+ "03 Rà": {
+  "def": 22,
+  "inic": 19,
+  "perc": 13,
+  "fort": 10,
+  "refl": 22,
+  "vont": 16,
+  "acro": 19,
+  "atua": 21,
+  "enga": 21,
+  "joga": 21,
+  "luta": 27
+ },
+ "03 Sihnion & Sillion": {
+  "def": 25,
+  "inic": 13,
+  "perc": 8,
+  "fort": 13,
+  "refl": 18,
+  "vont": 6,
+  "acro": 15,
+  "inti": 7,
+  "luta": 22,
+  "pont": 16
+ },
+ "03 Siora": {
+  "def": 18,
+  "inic": 11,
+  "perc": 8,
+  "fort": 6,
+  "refl": 12,
+  "vont": 19,
+  "conh": 18,
+  "mist": 21,
+  "luta": 13,
+  "pont": 16
+ },
+ "04 Aaron Sauer": {
+  "def": 39,
+  "inic": 17,
+  "perc": 12,
+  "fort": 11,
+  "refl": 24,
+  "vont": 18,
+  "cava": 15,
+  "dipl": 14,
+  "enga": 14,
+  "furt": 17,
+  "inti": 14,
+  "intu": 10,
+  "inve": 14,
+  "joga": 14,
+  "ladi": 17,
+  "mist": 15,
+  "nobr": 13,
+  "pilo": 15,
+  "luta": 32,
+  "pont": 32
+ },
+ "04 Bando Pirata": {
+  "def": 25,
+  "inic": 5,
+  "perc": 3,
+  "fort": 12,
+  "refl": 17,
+  "vont": 7,
+  "acro": 10,
+  "atle": 9
+ },
+ "04 Bhalorg": {
+  "def": 46,
+  "inic": 11,
+  "perc": 20,
+  "fort": 28,
+  "refl": 14,
+  "vont": 22,
+  "atle": 21,
+  "reli": 18,
+  "sobr": 18,
+  "luta": 39
+ },
+ "04 Capitã Alurra": {
+  "def": 30,
+  "inic": 15,
+  "perc": 7,
+  "fort": 16,
+  "refl": 22,
+  "vont": 10,
+  "acro": 17,
+  "atle": 13,
+  "furt": 15,
+  "inti": 14,
+  "pilo": 18,
+  "luta": 23,
+  "pont": 26
+ },
+ "04 Ginete de Serpe": {
+  "def": 33,
+  "inic": 13,
+  "perc": 9,
+  "fort": 20,
+  "refl": 15,
+  "vont": 10,
+  "cava": 13,
+  "inti": 13,
+  "luta": 29
+ },
+ "04 Goblin": {
+  "def": 35,
+  "inic": 16,
+  "perc": 12,
+  "fort": 15,
+  "refl": 18,
+  "vont": 9,
+  "acro": 18,
+  "atle": 11,
+  "furt": 20,
+  "luta": 34,
+  "pont": 34
+ },
+ "04 Kaminari & Raijin": {
+  "def": 36,
+  "inic": 15,
+  "perc": 7,
+  "fort": 16,
+  "refl": 21,
+  "vont": 11,
+  "acro": 18,
+  "luta": 36
+ },
+ "04 Pudim Alvinegro": {
+  "def": 30,
+  "inic": 10,
+  "perc": 10,
+  "fort": 30,
+  "refl": 24,
+  "vont": 19,
+  "luta": 37
+ },
+ "04 Revoada de Serpes": {
+  "def": 24,
+  "inic": 7,
+  "perc": 9,
+  "fort": 12,
+  "refl": 18,
+  "vont": 7
+ },
+ "04 Thalliathos": {
+  "def": 30,
+  "inic": 11,
+  "perc": 10,
+  "fort": 14,
+  "refl": 22,
+  "vont": 28,
+  "conh": 18,
+  "inti": 15,
+  "mist": 20,
+  "nobr": 20
+ },
+ "04 Turba de Zumbis do Pântano": {
+  "def": 20,
+  "inic": 2,
+  "perc": 5,
+  "fort": 16,
+  "refl": 11,
+  "vont": 6
+ },
+ "04 Verme do Gelo Larva": {
+  "def": 36,
+  "inic": 10,
+  "perc": 13,
+  "fort": 22,
+  "refl": 16,
+  "vont": 10,
+  "furt": 5,
+  "luta": 29
+ },
+ "04 Verme do Pântano": {
+  "def": 28,
+  "inic": 9,
+  "perc": 10,
+  "fort": 21,
+  "refl": 15,
+  "vont": 10,
+  "luta": 26
+ },
+ "05 ARQUEMIS-B": {
+  "def": 54,
+  "inic": 15,
+  "perc": 17,
+  "fort": 30,
+  "refl": 17,
+  "vont": 24,
+  "luta": 47
+ },
+ "05 Bateria de Artilharia": {
+  "def": 32,
+  "inic": 2,
+  "perc": 12,
+  "fort": 15,
+  "refl": 9,
+  "vont": 21,
+  "pont": 25
+ },
+ "05 Ber'baram": {
+  "def": 30,
+  "inic": 9,
+  "perc": 10,
+  "fort": 20,
+  "refl": 17,
+  "vont": 7,
+  "luta": 26
+ },
+ "05 Manada de Ber'baram": {
+  "def": 30,
+  "inic": 11,
+  "perc": 12,
+  "fort": 22,
+  "refl": 19,
+  "vont": 9
+ },
+ "05 Corvo de Krauser": {
+  "def": 50,
+  "inic": 17,
+  "perc": 13,
+  "fort": 28,
+  "refl": 22,
+  "vont": 15,
+  "furt": 18,
+  "luta": 43,
+  "pont": 43
+ },
+ "05 Diligência Dracocérbera": {
+  "def": 44,
+  "inic": 11,
+  "perc": 11,
+  "fort": 28,
+  "refl": 14,
+  "vont": 22,
+  "furt": 16,
+  "luta": 39
+ },
+ "05 Golem de Reconhecimento": {
+  "def": 26,
+  "inic": 13,
+  "perc": 13,
+  "fort": 13,
+  "refl": 17,
+  "vont": 7,
+  "sobr": 13,
+  "luta": 26,
+  "pont": 26
+ },
+ "05 Grupo de Assalto de Elite": {
+  "def": 24,
+  "inic": 6,
+  "perc": 5,
+  "fort": 16,
+  "refl": 11,
+  "vont": 7,
+  "pont": 22
+ },
+ "05 Hidra Helicoide": {
+  "def": 44,
+  "inic": 11,
+  "perc": 11,
+  "fort": 28,
+  "refl": 22,
+  "vont": 14,
+  "furt": 16,
+  "luta": 39
+ },
+ "05 Príncipe Conrad Kor Kovith": {
+  "def": 53,
+  "inic": 20,
+  "perc": 14,
+  "fort": 30,
+  "refl": 24,
+  "vont": 16,
+  "atle": 20,
+  "guer": 18,
+  "inti": 18,
+  "luta": 46
+ },
+ "05 Reator da Tormenta": {
+  "def": 52,
+  "inic": 19,
+  "perc": 24,
+  "fort": 30,
+  "refl": 22,
+  "vont": 24,
+  "mist": 24,
+  "luta": 50
+ },
+ "05 Cavaleiro do Leopardo Negro": {
+  "def": 36,
+  "inic": 17,
+  "perc": 15,
+  "fort": 21,
+  "refl": 11,
+  "vont": 17,
+  "furt": 8,
+  "inti": 17,
+  "mist": 19,
+  "luta": 28
+ },
+ "06 Adramalek, Cardeal da Dominação": {
+  "def": 63,
+  "inic": 31,
+  "perc": 23,
+  "fort": 34,
+  "refl": 30,
+  "vont": 20,
+  "luta": 45
+ },
+ "06 Elemental Corrompido": {
+  "def": 53,
+  "inic": 19,
+  "perc": 14,
+  "fort": 30,
+  "refl": 24,
+  "vont": 16,
+  "luta": 46
+ },
+ "06 Eridibus (Centopeia-Dragão)": {
+  "def": 64,
+  "inic": 26,
+  "perc": 28,
+  "fort": 34,
+  "refl": 35,
+  "vont": 20,
+  "luta": 59
+ },
+ "06 Eridibus (Bisão da Montanha)": {
+  "def": 64,
+  "inic": 21,
+  "perc": 28,
+  "fort": 34,
+  "refl": 28,
+  "vont": 20,
+  "luta": 57
+ },
+ "06 Eridibus (Lula Abissal)": {
+  "def": 64,
+  "inic": 31,
+  "perc": 28,
+  "fort": 20,
+  "refl": 29,
+  "vont": 34,
+  "luta": 54
+ },
+ "06 Esmagador Coletivo": {
+  "def": 39,
+  "inic": 12,
+  "perc": 13,
+  "fort": 32,
+  "refl": 12,
+  "vont": 18,
+  "luta": 39
+ },
+ "06 Ezequias Heldret": {
+  "def": 46,
+  "inic": 29,
+  "perc": 29,
+  "fort": 20,
+  "refl": 36,
+  "vont": 34,
+  "conh": 33,
+  "dipl": 23,
+  "intu": 26,
+  "mist": 33,
+  "reli": 26,
+  "luta": 50
+ },
+ "06 Hashmalan, Cardeal da Assimilação": {
+  "def": 45,
+  "inic": 33,
+  "perc": 33,
+  "fort": 33,
+  "refl": 33,
+  "vont": 33
+ },
+ "06 Ezzayn": {
+  "def": 46,
+  "inic": 15,
+  "perc": 18,
+  "fort": 27,
+  "refl": 25,
+  "vont": 16
+ },
+ "06 Sarektril": {
+  "def": 50,
+  "inic": 20,
+  "perc": 22,
+  "fort": 28,
+  "refl": 26,
+  "vont": 14,
+  "guer": 21,
+  "intu": 19,
+  "luta": 43
+ },
+ "06 Zirradak": {
+  "def": 55,
+  "inic": 25,
+  "perc": 24,
+  "fort": 20,
+  "refl": 36,
+  "vont": 28,
+  "enga": 25,
+  "furt": 25,
+  "intu": 21,
+  "luta": 46
+ },
+ "06 Queklain, Cardeal da Devoção": {
+  "def": 64,
+  "inic": 15,
+  "perc": 19,
+  "fort": 32,
+  "refl": 25,
+  "vont": 26,
+  "conh": 16,
+  "dipl": 22,
+  "intu": 20,
+  "reli": 20,
+  "luta": 54
+ },
+ "06 Rhond, Deus das Armas": {
+  "def": 60,
+  "inic": 17,
+  "perc": 24,
+  "fort": 34,
+  "refl": 20,
+  "vont": 28,
+  "reli": 28,
+  "luta": 48
+ },
+ "06 Thuwarokk": {
+  "def": 50,
+  "inic": 11,
+  "perc": 12,
+  "fort": 30,
+  "refl": 24,
+  "vont": 16,
+  "luta": 48
+ },
+ "06 Sacerdote de Aharadak": {
+  "def": 38,
+  "inic": 17,
+  "perc": 15,
+  "fort": 16,
+  "refl": 10,
+  "vont": 22,
+  "inti": 9,
+  "reli": 16,
+  "luta": 30
+ }
+}

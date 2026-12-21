@@ -1,0 +1,66 @@
+{
+  "name": "Armas de Rhond: Inventor",
+  "type": "poder",
+  "img": "icons/svg/aura.svg",
+  "effects": [],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Ferramenta de Precisão: ao atacar lefeu ou criatura da Tormenta, recebe Encontrar Fraqueza. Participação na Construção: a arma conta como feita por você e seu dano aumenta em um passo. Vale apenas empunhando a arma.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 109)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Armas de Rhond",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
+  "_id": "38FVlNO5NsOh8Ve7",
+  "_key": "!items!38FVlNO5NsOh8Ve7"
+}

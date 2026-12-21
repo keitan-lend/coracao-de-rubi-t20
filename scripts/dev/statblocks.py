@@ -19,9 +19,13 @@ def columns(pdf, p):
         out.append([l for l in L if l.strip()])
     return out   # [coluna esquerda, coluna direita]
 
-HEAD = re.compile(r'^\s*(?:(?P<name>[^\n]{1,60}?)\s{2,})?ND\s+(?P<nd>\d+(?:/\d+)?|S\+?)(?:\s{2,}\S.*)?\s*$')
+HEAD = re.compile(r'^\s*(?:(?P<name>[^\n]{1,60}?)\s+)?[Nn][Dd]\s+(?P<nd>\d+(?:/\d+)?|S\+?)(?:\s{2,}\S.*|\s+\S{1,2})?\s*$')
 
 LABELS = re.compile(r'^\s*(INICIATIVA|DEFESA|PONTOS DE|DESLOCAMENTO|CORPO A CORPO|À DISTÂNCIA|FOR\s+[-—–\d]|PERÍCIAS|EQUIPAMENTO|TESOURO|MAGIAS|•)', re.I)
+
+def fim_tesouro(l):
+    l = re.sub(r'\s+[A-Za-z]{1,2}$', '', l.strip())
+    return l.endswith('.') or bool(re.search(r'Tesouro\s+(Nenhum|Padrão|Metade|Dobro)$', l, re.I))
 
 def blocks(pdf, p0, p1):
     """Devolve lista de (pagina, nome, nd, linhas_do_bloco), lendo coluna esquerda e direita de cada página.
@@ -51,9 +55,10 @@ def blocks(pdf, p0, p1):
             elif seen_attr and not LABELS.match(cur) and re.match(r'^\s*[A-ZÀ-Ú][a-zà-ú]', cur) and re.search(r'[.)]\s*$', lines[-1]):
                 break                               # voltou o texto narrativo
             lines.append(cur)
-            if 'TESOURO' in cur:
-                if not cur.rstrip().endswith('.') and k + 1 < n:
-                    lines.append(flat[k + 1][1])
+            if seen_attr and re.search(r'\bTesouro\b', cur, re.I):     # o bloco acaba na frase do Tesouro
+                j = k
+                while not fim_tesouro(lines[-1] if j == k else flat[j][1]) and j + 1 < n and j - k < 4:
+                    j += 1; lines.append(flat[j][1])
                 break
             k += 1
         res.append((p, (m.group('name') or '').strip(), m.group('nd'), lines))

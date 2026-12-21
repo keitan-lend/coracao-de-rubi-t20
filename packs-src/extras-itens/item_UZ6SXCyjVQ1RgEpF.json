@@ -1,0 +1,35 @@
+{
+  "name": "Éter Elemental (Frio)",
+  "type": "consumivel",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "system": {
+    "qtd": 1,
+    "preco": 60,
+    "espacos": 1,
+    "description": {
+      "value": "<p>Aplique em uma arma ou munição com uma ação padrão: +1d4 de dano de frio até o fim da cena. Preço T$ 60.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 27)"
+  },
+  "_id": "UZ6SXCyjVQ1RgEpF",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!UZ6SXCyjVQ1RgEpF"
+}

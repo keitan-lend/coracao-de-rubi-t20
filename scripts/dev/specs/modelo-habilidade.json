@@ -1,0 +1,65 @@
+{
+ "name": "Bomba de Ácido",
+ "type": "poder",
+ "img": "systems/tormenta20/icons/poderes/combate.webp",
+ "system": {
+  "description": {
+   "value": "<p>Jaren dispara um frasco de ácido em um ponto em alcance curto. Criaturas num raio de 3m sofrem 6d4+6 pontos de dano de ácido e ficam vulneráveis (Ref CD 23 reduz o dano à metade e evita a condição). Recarga (movimento).</p>",
+   "unidentified": ""
+  },
+  "source": "",
+  "ativacao": {
+   "execucao": "action",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "inst",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "efeito": "",
+  "alcance": "none",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "ability",
+  "subtipo": "",
+  "origin": "",
+  "tags": [],
+  "chatFlavor": "",
+  "chatGif": "",
+  "rolltags": [],
+  "automationtags": []
+ },
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "coreVersion": "14.370",
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "createdTime": null,
+  "modifiedTime": null,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ },
+ "_id": "hzwPRtmmlGaBQmSe",
+ "folder": null,
+ "sort": 500000,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Cálices Encantados de Mulk",
+  "type": "equipamento",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "system": {
+    "qtd": 1,
+    "preco": 7500,
+    "espacos": 1,
+    "tipo": "acessorio",
+    "description": {
+      "value": "<p>Com a palavra de comando, um cálice torna venenoso o líquido dentro dele (Fort CD Int; enjoado e perde 4d12 PV por rodada, por 10 rodadas) e o outro o transforma em antídoto. Acessório médio, T$ 7.500.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 60)"
+  },
+  "_id": "iDBUSY8V12RYT8Uf",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!iDBUSY8V12RYT8Uf"
+}

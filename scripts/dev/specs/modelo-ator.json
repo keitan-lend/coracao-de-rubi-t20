@@ -1,0 +1,796 @@
+{
+ "_id": "2X7HvGkxbI4xB9RM",
+ "name": "Anão Capanga",
+ "type": "npc",
+ "img": "icons/svg/mystery-man.svg",
+ "system": {
+  "atributos": {
+   "for": {
+    "value": 0,
+    "bonus": 0,
+    "base": 2,
+    "racial": 0
+   },
+   "des": {
+    "value": 0,
+    "bonus": 0,
+    "base": -1,
+    "racial": 0
+   },
+   "con": {
+    "value": 0,
+    "bonus": 0,
+    "base": 3,
+    "racial": 0
+   },
+   "int": {
+    "value": 0,
+    "bonus": 0,
+    "base": 0,
+    "racial": 0
+   },
+   "sab": {
+    "value": 0,
+    "bonus": 0,
+    "base": 1,
+    "racial": 0
+   },
+   "car": {
+    "value": 0,
+    "bonus": 0,
+    "base": -1,
+    "racial": 0
+   }
+  },
+  "attributes": {
+   "cd": 0,
+   "pv": {
+    "value": 13,
+    "min": -500,
+    "max": 13,
+    "temp": 0
+   },
+   "pm": {
+    "value": 0,
+    "min": 0,
+    "max": 0,
+    "temp": 0
+   },
+   "movement": {
+    "burrow": {
+     "base": 0,
+     "bonus": []
+    },
+    "climb": {
+     "base": 0,
+     "bonus": []
+    },
+    "fly": {
+     "base": 0,
+     "bonus": []
+    },
+    "swim": {
+     "base": 0,
+     "bonus": []
+    },
+    "walk": {
+     "base": 6,
+     "bonus": []
+    },
+    "unit": "m",
+    "hover": false,
+    "tags": []
+   },
+   "defesa": {
+    "base": 10,
+    "value": 0,
+    "outros": 0,
+    "atributo": "des",
+    "pda": 0,
+    "bonus": [],
+    "condi": 0
+   },
+   "sentidos": {
+    "value": [
+     "escuro"
+    ],
+    "custom": ""
+   },
+   "conjuracao": "int",
+   "nivel": {
+    "value": 1,
+    "xp": {
+     "value": 0,
+     "pct": 0,
+     "proximo": 0
+    }
+   },
+   "nd": "1/2",
+   "carga": {
+    "value": 0,
+    "base": 10,
+    "bonus": [],
+    "max": 0,
+    "pct": 0,
+    "encumbered": false,
+    "atributo": "for",
+    "limit": 0
+   },
+   "treino": 0
+  },
+  "detalhes": {
+   "biography": {
+    "value": "",
+    "public": ""
+   },
+   "raca": "Anão",
+   "tipo": "hum",
+   "divindade": "",
+   "equipamento": "",
+   "resistencias": "",
+   "tesouro": "Nenhum.",
+   "role": "solo",
+   "origem": "",
+   "ataquescac": "Machado de batalha +10 (1d8+6 x3).",
+   "movimento": "",
+   "ataquesad": ""
+  },
+  "tracos": {
+   "tamanho": "med",
+   "resistencias": {
+    "perda": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "acido": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "corte": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "eletricidade": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "essencia": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "fogo": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "frio": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "impacto": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "luz": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "psiquico": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "perfuracao": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "trevas": {
+     "value": 0,
+     "base": 0,
+     "bonus": [],
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "excecao": 0,
+     "danoPorDado": false
+    },
+    "dano": {
+     "value": 0,
+     "imunidade": false,
+     "vulnerabilidade": false,
+     "base": 0,
+     "bonus": [],
+     "excecao": 0,
+     "danoPorDado": false
+    }
+   },
+   "ic": {
+    "value": [],
+    "custom": ""
+   },
+   "idiomas": {
+    "value": [
+     "comum"
+    ]
+   },
+   "profArmaduras": {
+    "value": []
+   },
+   "profArmas": {
+    "value": []
+   }
+  },
+  "dinheiro": {
+   "tl": 0,
+   "to": 0,
+   "tp": 0,
+   "tc": 0
+  },
+  "resources": {
+   "primary": {
+    "value": 0,
+    "max": 0,
+    "label": "Recurso 1"
+   },
+   "secondary": {
+    "value": 0,
+    "max": 0,
+    "label": "Recurso 2"
+   },
+   "tertiary": {
+    "value": 0,
+    "max": 0,
+    "label": "Recurso 3"
+   },
+   "deathsave": {
+    "value": 0,
+    "max": 3,
+    "label": "Falha na Morte"
+   },
+   "shadow": {
+    "value": 0,
+    "max": 5,
+    "label": "Pontos de Sombra"
+   },
+   "catarse": {
+    "value": 0,
+    "max": 3,
+    "label": "Catarse"
+   }
+  },
+  "pericias": {
+   "acro": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "ades": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "atle": {
+    "atributo": "for",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "atua": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "cava": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "conh": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "cura": {
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "dipl": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "enga": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "fort": {
+    "atributo": "con",
+    "outros": 2,
+    "treinado": true
+   },
+   "furt": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "guer": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "inic": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": true
+   },
+   "inti": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "intu": {
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "label": "",
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false
+   },
+   "inve": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "joga": {
+    "atributo": "car",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "ladi": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "luta": {
+    "atributo": "for",
+    "outros": 6,
+    "treinado": true,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "mist": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "nobr": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "ofi0": {
+    "atributo": "int",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "perc": {
+    "atributo": "sab",
+    "outros": 2,
+    "treinado": true
+   },
+   "pilo": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "pont": {
+    "atributo": "des",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "refl": {
+    "atributo": "des",
+    "outros": 2,
+    "treinado": true
+   },
+   "reli": {
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "sobr": {
+    "atributo": "sab",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   },
+   "vont": {
+    "atributo": "sab",
+    "outros": -1,
+    "treinado": false
+   },
+   "_pc0": {
+    "atributo": "for",
+    "outros": 0,
+    "treinado": false,
+    "st": false,
+    "pda": false,
+    "size": false,
+    "custom": false,
+    "label": ""
+   }
+  },
+  "modificadores": {
+   "atributos": {
+    "geral": [
+     ""
+    ],
+    "fisicos": [
+     ""
+    ],
+    "mentais": [
+     ""
+    ],
+    "for": [
+     ""
+    ],
+    "des": [
+     ""
+    ],
+    "con": [
+     ""
+    ],
+    "int": [
+     ""
+    ],
+    "sab": [
+     ""
+    ],
+    "car": [
+     ""
+    ]
+   },
+   "dano": {
+    "geral": [
+     ""
+    ],
+    "cac": [
+     ""
+    ],
+    "ad": [
+     ""
+    ],
+    "mag": [
+     ""
+    ],
+    "alq": [
+     ""
+    ]
+   },
+   "custoPM": 0,
+   "pericias": {
+    "geral": [
+     ""
+    ],
+    "semataque": [
+     ""
+    ],
+    "ataque": [
+     ""
+    ],
+    "resistencia": [
+     ""
+    ],
+    "atr": {
+     "for": [
+      ""
+     ],
+     "des": [
+      ""
+     ],
+     "con": [
+      ""
+     ],
+     "int": [
+      ""
+     ],
+     "sab": [
+      ""
+     ],
+     "car": [
+      ""
+     ]
+    }
+   },
+   "ataque": {
+    "geral": [],
+    "cac": [],
+    "ad": []
+   },
+   "cura": {
+    "geral": [],
+    "mag": [],
+    "alq": []
+   }
+  },
+  "name": "Anão Capanga ND 1/2"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "FHAsCYobEuIXdnkd",
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ },
+ "prototypeToken": {
+  "flags": {},
+  "name": "Anão Capanga",
+  "displayName": 0,
+  "width": 1,
+  "height": 1,
+  "lockRotation": false,
+  "rotation": 0,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 0,
+  "bar1": {
+   "attribute": "attributes.pv"
+  },
+  "bar2": {
+   "attribute": "attributes.pm"
+  },
+  "randomImg": false,
+  "alpha": 1,
+  "light": {
+   "dim": 0,
+   "bright": 0,
+   "angle": 360,
+   "color": null,
+   "alpha": 1,
+   "animation": {
+    "speed": 5,
+    "intensity": 5,
+    "type": null,
+    "reverse": false
+   },
+   "coloration": 1,
+   "attenuation": 0.5,
+   "luminosity": 0.5,
+   "saturation": 0,
+   "contrast": 0,
+   "shadows": 0,
+   "darkness": {
+    "min": 0,
+    "max": 1
+   },
+   "negative": false,
+   "priority": 0
+  },
+  "texture": {
+   "src": "icons/svg/mystery-man.svg",
+   "tint": "#ffffff",
+   "scaleX": 1.2,
+   "scaleY": 1.2,
+   "anchorX": 0.5,
+   "anchorY": 0.5,
+   "fit": "contain",
+   "alphaThreshold": 0.75
+  },
+  "sight": {
+   "angle": 360,
+   "enabled": true,
+   "range": 30,
+   "brightness": 1,
+   "visionMode": "basic",
+   "color": null,
+   "attenuation": 0.1,
+   "saturation": 0,
+   "contrast": 0
+  },
+  "detectionModes": {},
+  "appendNumber": false,
+  "prependAdjective": false,
+  "occludable": {
+   "radius": 0
+  },
+  "ring": {
+   "enabled": false,
+   "colors": {
+    "ring": null,
+    "background": null
+   },
+   "effects": 1,
+   "subject": {
+    "scale": 1,
+    "texture": null
+   }
+  },
+  "turnMarker": {
+   "mode": 1,
+   "animation": null,
+   "src": null,
+   "disposition": false
+  },
+  "movementAction": null,
+  "depth": 2
+ },
+ "_stats": {
+  "coreVersion": "14.370",
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "createdTime": null,
+  "modifiedTime": null,
+  "lastModifiedBy": null,
+  "compendiumSource": null,
+  "duplicateSource": null,
+  "exportSource": null
+ }
+}

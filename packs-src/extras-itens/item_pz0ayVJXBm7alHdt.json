@@ -1,0 +1,36 @@
+{
+  "name": "Adaga do Último Suspiro",
+  "type": "equipamento",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "system": {
+    "qtd": 1,
+    "preco": 70000,
+    "espacos": 1,
+    "tipo": "acessorio",
+    "description": {
+      "value": "<p>Adaga formidável assassina sanguinária. Gaste 2 PM e toque um cadáver para ver a última cena que ele viu. Arma específica, T$ 70.000.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 60)"
+  },
+  "_id": "pz0ayVJXBm7alHdt",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!pz0ayVJXBm7alHdt"
+}

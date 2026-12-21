@@ -1,0 +1,111 @@
+{
+  "name": "Reynard, o Arquimago (Parceiro)",
+  "type": "poder",
+  "img": "icons/svg/mystery-man.svg",
+  "effects": [
+    {
+      "_id": "dJin0DgTIb7ASwR5",
+      "name": "Reynard, o Arquimago (Parceiro)",
+      "type": "base",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "changes": [
+          {
+            "key": "system.pericias.mist.bonus",
+            "value": "5",
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.pericias.vont.bonus",
+            "value": "5",
+            "type": "add",
+            "phase": "initial"
+          },
+          {
+            "key": "system.attributes.pm.bonus.total",
+            "value": "20",
+            "type": "add",
+            "phase": "initial"
+          }
+        ]
+      },
+      "disabled": false,
+      "transfer": true,
+      "flags": {
+        "tormenta20": {}
+      },
+      "_stats": {
+        "coreVersion": "14.370",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "flags": {},
+  "system": {
+    "description": {
+      "value": "<p>Você recebe +5 em Misticismo e Vontade, +20 PM e pode lançar Globo de Invulnerabilidade e Relâmpago Flamejante de Reynard.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 108)",
+    "ativacao": {
+      "execucao": "passive",
+      "custo": 0,
+      "qtd": "",
+      "condicao": "",
+      "special": ""
+    },
+    "duracao": {
+      "value": 0,
+      "units": "inst",
+      "special": ""
+    },
+    "range": {
+      "value": null,
+      "units": ""
+    },
+    "efeito": "",
+    "alcance": "none",
+    "area": "",
+    "resistencia": {
+      "pericia": "",
+      "atributo": "",
+      "bonus": 0,
+      "txt": ""
+    },
+    "rolls": [],
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "rolltags": [],
+    "automationtags": []
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "sort": 0,
+  "_id": "Z2NFWMNGHAqWf6Tm",
+  "_key": "!items!Z2NFWMNGHAqWf6Tm"
+}

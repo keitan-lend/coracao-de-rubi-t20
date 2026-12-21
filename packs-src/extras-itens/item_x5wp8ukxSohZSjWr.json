@@ -1,0 +1,36 @@
+{
+  "name": "Pulmão da Montanha",
+  "type": "equipamento",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "system": {
+    "qtd": 1,
+    "preco": 0,
+    "espacos": 1,
+    "tipo": "acessorio",
+    "description": {
+      "value": "<p>Fole rúnico capaz de aspirar e expirar energias elementais, necessário para forjar aço-rubi. Artefato.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 60)"
+  },
+  "_id": "x5wp8ukxSohZSjWr",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!x5wp8ukxSohZSjWr"
+}

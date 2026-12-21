@@ -1,0 +1,36 @@
+{
+  "name": "Espada da Tormenta",
+  "type": "equipamento",
+  "img": "icons/svg/item-bag.svg",
+  "effects": [],
+  "system": {
+    "qtd": 1,
+    "preco": 46600,
+    "espacos": 1,
+    "tipo": "acessorio",
+    "description": {
+      "value": "<p>Espada bastarda aumentada atroz de matéria vermelha, ameaçadora e formidável; +5 em testes para não ser desarmado. Arma específica maior, T$ 46.600.</p>",
+      "unidentified": ""
+    },
+    "source": "Coração de Rubi (p. 126)"
+  },
+  "_id": "nTYyjjHriTxVx4Yo",
+  "folder": null,
+  "sort": 0,
+  "flags": {},
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "coreVersion": "14.370",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "createdTime": null,
+    "modifiedTime": null,
+    "lastModifiedBy": null,
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!nTYyjjHriTxVx4Yo"
+}
