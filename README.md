@@ -1,5 +1,12 @@
 # Coração de Rubi - Tormenta20 (Foundry v14)
 
+> [!IMPORTANT]
+> **Projeto de fã, sem fins lucrativos e sem vínculo com a editora.**
+> Tormenta 20 é propriedade da [Jambô Editora](https://jamboeditora.com.br/).
+> Este módulo não substitui o livro.
+>
+> **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
+
 Fichas, mapas, handouts e itens da Jornada Heroica **Coração de Rubi**. Não traz a história: é preciso ter o livro.
 Requer Foundry v14 e Tormenta20 1.6.7.
 
