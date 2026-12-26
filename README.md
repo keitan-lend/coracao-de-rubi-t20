@@ -10,7 +10,7 @@
 Fichas, mapas, handouts e itens da Jornada Heroica **Coração de Rubi**. Não traz a história: é preciso ter o livro.
 Requer Foundry v14 e Tormenta20 1.6.7.
 
-## Situação (0.2.0)
+## Situação (0.3.0)
 As seis aventuras. Depois de ativar o módulo, importe cada uma pelo compêndio "Coração de Rubi - Aventuras".
 
 ## Instalar pelo manifesto

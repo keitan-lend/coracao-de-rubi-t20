@@ -876,7 +876,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude Metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -889,7 +889,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 24
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -1640,7 +1644,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -2074,7 +2078,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -2087,7 +2091,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 24
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -9880,7 +9888,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Vontade Evita"
             },
             "rolls": [],
             "tipo": "ability",
@@ -9898,7 +9906,11 @@
           "ownership": {
             "default": 0
           },
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 29
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -10123,7 +10135,7 @@
           "_id": "HVFvPPFu9Mp8xUFd"
         },
         {
-          "name": "Espada longa x2",
+          "name": "Espada longa",
           "type": "arma",
           "img": "systems/tormenta20/icons/itens/equipamentos/espada-longa.webp",
           "effects": [],
@@ -10138,7 +10150,7 @@
             "carregado": true,
             "peso": 2,
             "espacos": 1,
-            "qtd": 1,
+            "qtd": 2,
             "preco": 15,
             "pv": {
               "value": 0,
@@ -10162,7 +10174,7 @@
                     ""
                   ],
                   [
-                    "0",
+                    "11",
                     "",
                     ""
                   ]
@@ -10640,7 +10652,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "hum",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "cura acelerada 10, redução de dano 10/luz.",
@@ -10766,7 +10778,7 @@
               "value": 10,
               "imunidade": false,
               "vulnerabilidade": false,
-              "base": 0,
+              "base": 10,
               "bonus": [],
               "excecao": 0,
               "danoPorDado": false
@@ -11659,6 +11671,9 @@
             "pm": {}
           },
           "version": "1.3.0.0"
+        },
+        "tormenta20-correcoes": {
+          "intNula": true
         }
       },
       "system": {
@@ -11782,7 +11797,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "hum",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "redução de corte, frio e perfuração 5",
@@ -11816,7 +11831,7 @@
             },
             "corte": {
               "value": 5,
-              "base": 0,
+              "base": 5,
               "bonus": [],
               "imunidade": false,
               "vulnerabilidade": false,
@@ -11852,7 +11867,7 @@
             },
             "frio": {
               "value": 5,
-              "base": 0,
+              "base": 5,
               "bonus": [],
               "imunidade": false,
               "vulnerabilidade": false,
@@ -11888,7 +11903,7 @@
             },
             "perfuracao": {
               "value": 5,
-              "base": 0,
+              "base": 5,
               "bonus": [],
               "imunidade": false,
               "vulnerabilidade": false,
@@ -12716,6 +12731,9 @@
             "pm": {}
           },
           "version": "1.3.0.0"
+        },
+        "tormenta20-correcoes": {
+          "incorporeo": true
         }
       },
       "system": {
@@ -12839,7 +12857,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "hum",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "incorpóreo",
@@ -13776,6 +13794,9 @@
             "pm": {}
           },
           "version": "1.3.0.0"
+        },
+        "tormenta20-correcoes": {
+          "intNula": true
         }
       },
       "system": {
@@ -13899,7 +13920,7 @@
             "public": ""
           },
           "raca": "Morto-vivo",
-          "tipo": "hum",
+          "tipo": "mor",
           "divindade": "",
           "equipamento": "",
           "resistencias": "redução de corte, frio e perfuração 5",
@@ -13933,7 +13954,7 @@
             },
             "corte": {
               "value": 5,
-              "base": 0,
+              "base": 5,
               "bonus": [],
               "imunidade": false,
               "vulnerabilidade": false,
@@ -13969,7 +13990,7 @@
             },
             "frio": {
               "value": 5,
-              "base": 0,
+              "base": 5,
               "bonus": [],
               "imunidade": false,
               "vulnerabilidade": false,
@@ -14005,7 +14026,7 @@
             },
             "perfuracao": {
               "value": 5,
-              "base": 0,
+              "base": 5,
               "bonus": [],
               "imunidade": false,
               "vulnerabilidade": false,
@@ -15316,7 +15337,7 @@
             "treinado": true,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -15868,7 +15889,7 @@
           "img": "icons/magic/symbols/runes-star-magenta.webp",
           "system": {
             "description": {
-              "value": "A cultista de Sszzaas lança magias como uma clériga de 7º nível (CD 22). 1º — Arma Mágica, Comando, Curar Ferimentos, Escuridão; 2º — Enxame de Pestes, Miasma Mefítico",
+              "value": "A cultista de Sszzaas lança magias como uma clériga de 7º nível (CD 26). 1º — Arma Mágica, Comando, Curar Ferimentos, Escuridão; 2º — Enxame de Pestes, Miasma Mefítico",
               "unidentified": ""
             },
             "source": "",
@@ -15987,10 +16008,14 @@
               "folder": null
             }
           ],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 26
+            }
+          },
           "system": {
             "description": {
-              "value": "Uma criatura em alcance curto fica atordoada por uma rodada (apenas uma vez por cena; Fort CD 22 evita)",
+              "value": "Uma criatura em alcance curto fica atordoada por uma rodada (apenas uma vez por cena; Fort CD 26 evita)",
               "unidentified": ""
             },
             "source": "Tormenta20 — Edição Jogo do Ano, p. 29",
@@ -16054,7 +16079,7 @@
           "img": "icons/creatures/abilities/stinger-poison-green.webp",
           "system": {
             "description": {
-              "value": "Perde 2d12 pontos de vida durante 3 rodadas (Fort CD 22 reduz para uma rodada).",
+              "value": "Perde 2d12 pontos de vida durante 3 rodadas (Fort CD 26 reduz para uma rodada).",
               "unidentified": ""
             },
             "source": "",
@@ -16177,7 +16202,11 @@
           "ownership": {
             "default": 0
           },
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 26
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -18919,7 +18948,7 @@
           }
         },
         "attributes": {
-          "cd": 22,
+          "cd": 26,
           "pv": {
             "value": 160,
             "min": -500,
@@ -19000,7 +19029,7 @@
             "public": ""
           },
           "raca": "medusa",
-          "tipo": "hum",
+          "tipo": "mon",
           "divindade": "",
           "equipamento": "",
           "resistencias": "resistência a veneno +5",

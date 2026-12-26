@@ -422,7 +422,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -1259,7 +1259,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude Evita"
             },
             "rolls": [],
             "tipo": "ability",
@@ -1272,7 +1272,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 26
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -1369,10 +1373,19 @@
               "slot": 0
             },
             "rolltags": [],
-            "automationtags": []
+            "automationtags": [],
+            "resistencia": {
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Fortitude Evita"
+            }
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 26
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -5138,7 +5151,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos Metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -5151,7 +5164,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 23
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -6182,7 +6199,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude Evita"
             },
             "rolls": [],
             "tipo": "ability",
@@ -6195,7 +6212,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 17
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -6740,7 +6761,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -7240,10 +7261,19 @@
               "slot": 0
             },
             "rolltags": [],
-            "automationtags": []
+            "automationtags": [],
+            "resistencia": {
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Fortitude Evita"
+            }
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 20
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -14203,7 +14233,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -16602,7 +16632,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -17675,7 +17705,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -18175,10 +18205,19 @@
               "slot": 0
             },
             "rolltags": [],
-            "automationtags": []
+            "automationtags": [],
+            "resistencia": {
+              "atributo": "",
+              "bonus": 0,
+              "txt": "Fortitude Evita"
+            }
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 20
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",

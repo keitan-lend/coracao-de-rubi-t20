@@ -2770,7 +2770,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -12207,7 +12207,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -12880,7 +12880,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos Evita"
             },
             "rolls": [],
             "tipo": "ability",
@@ -12893,7 +12893,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 30
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -12945,7 +12949,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos Metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -12958,7 +12962,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 30
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -12989,8 +12997,8 @@
         "flags": {},
         "name": "Pudim Alvinegro",
         "displayName": 0,
-        "width": 4,
-        "height": 4,
+        "width": 6,
+        "height": 6,
         "lockRotation": false,
         "rotation": 0,
         "actorLink": false,
@@ -13503,7 +13511,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -13937,7 +13945,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude"
             },
             "rolls": [],
             "tipo": "ability",
@@ -13950,7 +13958,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 20
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -17951,7 +17963,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -18320,7 +18332,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Fortitude Metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -18333,7 +18345,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 19
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -18385,7 +18401,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos Metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -18398,7 +18414,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 19
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -18944,7 +18964,7 @@
             "treinado": true,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -19530,7 +19550,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos Evita"
             },
             "rolls": [],
             "tipo": "ability",
@@ -19543,7 +19563,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 30
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -19595,7 +19619,7 @@
               "pericia": "",
               "atributo": "",
               "bonus": 0,
-              "txt": ""
+              "txt": "Reflexos Metade"
             },
             "rolls": [],
             "tipo": "ability",
@@ -19608,7 +19632,11 @@
             "automationtags": []
           },
           "effects": [],
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 30
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -20152,7 +20180,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -21068,7 +21096,11 @@
           "ownership": {
             "default": 0
           },
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 20
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -21809,7 +21841,9 @@
             }
           },
           "ic": {
-            "value": [],
+            "value": [
+              "paralisado"
+            ],
             "custom": ""
           },
           "idiomas": {
@@ -21969,7 +22003,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },
@@ -22377,7 +22411,7 @@
           "img": "icons/magic/control/fear-fright-monster-purple-blue.webp",
           "system": {
             "description": {
-              "value": "Vontade CD 21 evita (veja quadro ao lado)",
+              "value": "Vontade CD 31 evita (veja quadro ao lado)",
               "unidentified": ""
             },
             "source": "",
@@ -22532,7 +22566,11 @@
           "ownership": {
             "default": 0
           },
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 31
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -24523,7 +24561,11 @@
           "ownership": {
             "default": 0
           },
-          "flags": {},
+          "flags": {
+            "tormenta20-correcoes": {
+              "cd": 32
+            }
+          },
           "_stats": {
             "coreVersion": "14.370",
             "systemId": "tormenta20",
@@ -25525,7 +25567,7 @@
               "value": 10,
               "imunidade": false,
               "vulnerabilidade": false,
-              "base": 0,
+              "base": 10,
               "bonus": [],
               "excecao": 0,
               "danoPorDado": false
@@ -25701,7 +25743,7 @@
             "treinado": false,
             "st": false,
             "pda": false,
-            "size": false,
+            "size": true,
             "custom": false,
             "label": ""
           },

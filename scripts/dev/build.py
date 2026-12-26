@@ -350,3 +350,5 @@ for n,c in ADV.items():
     ids=[x['_id'] for x in actors+scenes+journal+adv['items']+folders]
     print(f'   atores {len(actors)} | cenas {len(scenes)} | handouts {len(journal)} | itens {len(ex)} | ids duplicados {len(ids)-len(set(ids))}')
 (ROOT/'docs/numeros-do-livro-demais.json').write_text(json.dumps(numbers,ensure_ascii=False,indent=1),encoding='utf-8')
+
+import ajustes; ajustes.main()

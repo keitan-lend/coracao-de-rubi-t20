@@ -2,7 +2,7 @@
   "id": "coracao-de-rubi-t20",
   "title": "Coração de Rubi - Tormenta20",
   "description": "Fichas, mapas, handouts e itens para a Jornada Heroica Coração de Rubi. Não inclui a história: é preciso ter o livro.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "compatibility": { "minimum": "14", "verified": "14" },
   "relationships": { "systems": [ { "id": "tormenta20", "type": "system", "compatibility": { "minimum": "1.6.7", "verified": "1.6.7" } } ] },
   "packs": [

@@ -15,3 +15,8 @@
 - Sihnion & Sillion são um ator só, como no livro.
 - Ataques especiais citados só no texto (armas do bando pirata, bestas dos guardas de Aslavi) não foram ajustados.
 - Masaru: três itens, um por nível; só o +2 em ataque tem efeito automático.
+
+# Ajustes da 0.3.0 (scripts/dev/ajustes.py)
+- Conferidas no livro básico v1.3 as fichas que vêm dele (tipo, Int nula, imunidades, RD, CD, ataque).
+- Fichas do livro da campanha não foram reconferidas; as marcas de Mamãe Glop e Esmagador Coletivo vêm da tabela do módulo tormenta20-correcoes.
+- Falta testar no Foundry.

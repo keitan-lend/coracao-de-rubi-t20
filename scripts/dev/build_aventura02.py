@@ -211,3 +211,5 @@ for i in extras: save('extras-itens',f"item_{i['_id']}.json",dict(i,_key=f"!item
 ids=[x['_id'] for x in actors+adv['scenes']+adv['journal']+items+folders]
 (ROOT/'docs/numeros-do-livro.json').write_text(json.dumps(numbers,ensure_ascii=False,indent=1),encoding='utf-8')
 print('atores',len(actors),'| itens',len(items),'| cenas',len(maps),'| ids duplicados',len(ids)-len(set(ids)))
+
+import ajustes; ajustes.main()
